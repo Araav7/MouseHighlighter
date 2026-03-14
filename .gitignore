@@ -1,0 +1,11 @@
+# Xcode
+build/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Build artifacts
+*.dmg
+dmg_staging/
